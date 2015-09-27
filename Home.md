@@ -14,19 +14,19 @@ GitHub Desktop provides a fast, easy way to contribute to projects from OS X and
 (by default this points to C:\Users\user\Documents\GitHub)
 
 ### Step 3 – Fork!
-A fork is a copy of a repository **(NOT THE MASTER)** and can be accomplish in two simple steps
+A fork is a copy of a repository and can be accomplish in two simple steps
 * Navigate to the repo at https://github.com/HydraShare/hydra
 * In the top-right corner of the page, click Fork
 (Make sure to select @yourusername)
 
 ### Step 4 – Grab Components
-* Navigate to https://github.com/HydraShare/hydra/blob/master/Install/Hydra_ExportFile.ghuser
-* Download the Hydra Grasshopper Component by clicking the "Raw" button
+* [Download the Grasshopper Component](https://github.com/HydraShare/hydra/blob/master/Install/Hydra_ExportFile.ghuser?raw=true)
 * Launch Grasshopper and navigate to File->Special Folders->User Object Folder
 * Move the downloaded component to this location
 * The Hydra Tab should not appear in the Grasshopper menu
 
 ### Step 5 - Upload
 * Supply the required inputs
-* View the results at http://?????
+* [View the results!](http://hydrashare.github.io/hydra/)
+
 (Note that if a target folder is not specified the default location is the default GitHub location mentioned above)
