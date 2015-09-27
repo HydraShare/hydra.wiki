@@ -23,7 +23,7 @@ A fork is a copy of a repository and can be accomplish in two simple steps
 * [Download the Grasshopper Component](https://github.com/HydraShare/hydra/blob/master/Install/Hydra_ExportFile.ghuser?raw=true)
 * Launch Grasshopper and navigate to File->Special Folders->User Object Folder
 * Move the downloaded component to this location
-* The Hydra Tab should not appear in the Grasshopper menu
+* The Hydra Tab should now appear in the Grasshopper menu
 
 ### Step 5 - Upload
 * Supply the required inputs
