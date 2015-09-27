@@ -28,6 +28,7 @@ A fork is a copy of a repository and can be accomplish in two simple steps
 ### Step 5 - Upload
 * Supply the required inputs
 ![Hydra Component Image](https://github.com/HydraShare/hydra/blob/master/Imgs/Required%20File%20Inputs.JPG?raw=true)
+* Return to the GitHub application and press sync located in the upper right corner
 * [View the results!](http://hydrashare.github.io/hydra/)
 
 (Note that if a target folder is not specified the default location is the default GitHub location mentioned above)
