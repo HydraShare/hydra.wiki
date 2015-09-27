@@ -20,14 +20,14 @@ A fork is a copy of a repository and can be accomplish in two simple steps
 (Make sure to select @yourusername)
 
 ### Step 4 – Grab Components
-* [Download the Grasshopper Component](https://github.com/HydraShare/hydra/blob/master/Install/Hydra_ExportFile.ghuser?raw=true)
+* [Download the Grasshopper Component](https://github.com/HydraShare/hydra/blob/installation/Install/Hydra_ExportFile.ghuser?raw=true)
 * Launch Grasshopper and navigate to File->Special Folders->User Object Folder
 * Move the downloaded component to this location
 * The Hydra Tab should now appear in the Grasshopper menu
 
 ### Step 5 - Upload
 * Supply the required inputs
-![Hydra Component Image](https://github.com/HydraShare/hydra/blob/master/Imgs/Required%20File%20Inputs.JPG?raw=true)
+![Hydra Component Image](https://github.com/HydraShare/hydra/raw/installation/Imgs/Required%20File%20Inputs.JPG)
 * Return to the GitHub application and press sync located in the upper right corner
 * [View the results!](http://hydrashare.github.io/hydra/)
 
