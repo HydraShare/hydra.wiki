@@ -35,3 +35,6 @@ A fork is a copy of a repository and can be accomplish in two simple steps
 * [View the results!](http://hydrashare.github.io/hydra/)
 
 (Note that if a target folder is not specified the default location is the default GitHub location mentioned above)
+
+### Notes for Use:
+If you rename a Hydra, you'll create a new entry. If you want to cull out the older versions (under the earlier names) navigate to your local Hydra folder in the default GitHub location or otherwise), delete the older files there, and then commit and push your changes.
