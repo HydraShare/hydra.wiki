@@ -44,8 +44,8 @@
 
 A Hydra folder includes:
 
-README.md: A markdown file that includes descriptions about the Hydra. The file name should always stay as README.md
-input.json: A json file that follows the above structure. The file name should always stay as input.json (all lower case)
-thumbnail file: An image file that is addressed in input.json as thumbnail
-image files: Any image file that is addressed in input.json
-to be downloaded file: The file that is addressed as "file" in input.json. This file is the only file that will be downloaded
+* **README.md**: A markdown file that includes descriptions about the Hydra. The file name should always stay as README.md
+*  **input.json**: A json file that follows the above structure.  The file name should always stay as input.json (all lower case)
+* **thumbnail file**: An image file that is addressed in input.json as thumbnail
+* **image files**: Any image file that is addressed in input.json
+* **to be downloaded file**: The file that is addressed as "file" in input.json. This file is the only file that will be downloaded
