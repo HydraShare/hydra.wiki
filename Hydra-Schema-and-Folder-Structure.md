@@ -49,3 +49,6 @@ A Hydra folder includes:
 * **thumbnail file**: An image file that is addressed in input.json as thumbnail
 * **image files**: Any image file that is addressed in input.json
 * **to be downloaded file**: The file that is addressed as "file" in input.json. This file is the only file that will be downloaded
+
+
+[Here](https://github.com/mostaphaRoudsari/hydra_1/tree/master/Remove_Ladybug_and_Honeybee) is an example with minimum number of files. You can have multiple images if needed.
