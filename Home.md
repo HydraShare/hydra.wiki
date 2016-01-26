@@ -26,8 +26,9 @@ A fork is a copy of a repository and can be accomplish in two simple steps
 * [Download the Grasshopper Component](https://github.com/HydraShare/hydra-grasshopper/raw/master/userobject/Hydra_ExportFile.ghuser)
 * Launch Grasshopper and navigate to File->Special Folders->User Object Folder
 * Move the downloaded component to this location
-* The Hydra Tab should now appear in the Grasshopper menu
-
+* Right click the component, navigate to properties, and select unblock
+* Reload Grasshopper by typing "GrasshopperUnloadPlugin" followed by "Grasshopper" in the Rhino command prompt
+* The Hydra Tab should now appear in the Grasshopper menu under the "Extra" tab
 ### Step 5 - Upload
 * Supply the required inputs
 ![Hydra Component Image](https://raw.githubusercontent.com/HydraShare/hydra-grasshopper/master/resources/Grasshopper_component.JPG)
