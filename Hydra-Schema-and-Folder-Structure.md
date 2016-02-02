@@ -19,11 +19,11 @@
                         {"image3.png": "Dynamo definition"},
                          {"Image4.tiff": "", ...}
                    ],
-"videos": {  /*
-                  links to videos on youtube, Vimeo, etc.: optional description
+"videos": [  /*
+                  links to embed videos on youtube, Vimeo, etc.: optional description
                   */
-                {"https://www.youtube.com/watch?v=9_u0dnyq2QI", "sunpath tutorial 1"}, ...
-                },
+                {"https://www.youtube.com/embed/9_u0dnyq2QI", "sunpath tutorial 1"}, ...
+                ],
 
 "tags": [  /* list of tags as string */
               "EnergyPlus", "Honeybee", "Energy", ...
