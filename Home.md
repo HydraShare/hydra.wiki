@@ -1,5 +1,5 @@
 #HydraShare
-Hydra is a web platform that allows users to share example files from Grasshopper (Dynamo coming soon).  Efficiently export your scripts to the Hydra repository using the Grasshopper and Dynamo components so you can share with the community!
+Hydra is a web platform that allows users to share example files from Grasshopper and Dynamo.  Efficiently export your scripts to the Hydra repository using the Grasshopper and Dynamo components so you can share with the community!
 
 If you would like a video that walks you through the installation, click [here](https://www.youtube.com/watch?v=bt34UvzLwgY)
 
